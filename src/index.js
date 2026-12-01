@@ -1,4 +1,4 @@
-const DEFAULT_BASE_URL = "https://scanmyprivacy.com";
+const DEFAULT_BASE_URL = "https://ipv4.scanmyprivacy.com/api/ip";
 
 /**
  * Fetches public IPv4 or IPv6 exposure details from ScanMyPrivacy.
@@ -29,6 +29,9 @@ async function checkExposure({ apiKey, ipv6 = false } = {}) {
   }
 
   const text = (await response.text()).trim();
+  if (text.startsWith("<")) {
+  throw new Error("Received HTML instead of an IP address from endpoint");
+  }
   return { ip: text, version: text.includes(":") ? 6 : 4 };
 }
 
