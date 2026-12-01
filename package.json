@@ -1,6 +1,6 @@
 {
   "name": "scanmyprivacy-cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency CLI and library for checking public IPv4/IPv6 exposure, ASN, and VPN status via ScanMyPrivacy.",
   "main": "src/index.js",
   "bin": {
