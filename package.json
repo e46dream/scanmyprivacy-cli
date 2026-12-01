@@ -4,7 +4,7 @@
   "description": "Zero-dependency CLI and library for checking public IPv4/IPv6 exposure, ASN, and VPN status via ScanMyPrivacy.",
   "main": "src/index.js",
   "bin": {
-    "scanmyprivacy": "./bin/cli.js"
+    "scanmyprivacy": "bin/cli.js"
   },
   "scripts": {
     "start": "node ./bin/cli.js"
